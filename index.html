@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yousha Muntahee | ECE Portfolio</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f5f8fa; --ink:#132238; --soft:#4d5d73; --line:#cfd9e3; --accent:#0b6e75; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1b2b; --ink:#e8eef4; --soft:#a5b4c6; --line:#2b3d55; --accent:#62cbc8; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:720px; margin:auto; padding:48px 20px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; }
+  h1 { font:600 2.4rem/1.15 Georgia, serif; margin:0; }
+  h2 { font:600 1.4rem Georgia, serif; border-bottom:2px solid var(--accent); padding-bottom:6px; margin-top:48px; }
+  h3 { font-size:1.05rem; margin:24px 0 4px; }
+  p { margin:6px 0; }
+  a { color:var(--accent); }
+  .soft { color:var(--soft); }
+  /* 16-point grid, like a 16-QAM constellation */
+  .dots { display:grid; grid-template-columns:repeat(4,10px); gap:14px; }
+  .dots i { width:10px; height:10px; border-radius:50%; background:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Yousha Muntahee</h1>
+      <p>Final-semester ECE student at KUET and frontend developer</p>
+      <p class="soft">Interested in networking and other ECE fields</p>
+      <p><a href="mailto:ymyousha7@gmail.com">Email</a> &nbsp; <a href="https://github.com/yousha07">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/yousha-muntahee-a195102a8?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a> &nbsp; <a href="cv.pdf">Download CV</a></p>
+    </div>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </header>
+
+  <h2>Research</h2>
+  <h3>Microring resonator based biosensor (undergraduate thesis, ongoing)</h3>
+  <p>Simulation-based study using Ansys Lumerical.</p>
+  <h3>Cryptographic approaches for IoT-cloud security (review paper, in progress)</h3>
+  <p>Reviews attribute-based encryption, lightweight cryptography and post-quantum methods.</p>
+
+  <h2>Academic projects</h2>
+  <h3>License plate detection and character segmentation</h3>
+  <p>Classical image processing in Python and OpenCV: CLAHE, Sobel edges, Otsu thresholding, deskewing and projection-profile segmentation. Group project.</p>
+  <h3>16-QAM wireless system under noise</h3>
+  <p>MATLAB study of how noise affects a 16-QAM digital communication system. Group project.</p>
+  <h3>Real vs AI-generated image classification</h3>
+  <p>CNN classifier built with TensorFlow and Keras on the CIFAKE dataset.</p>
+
+  <h2>Experience</h2>
+  <h3>Frontend developer, Unicorn Software and Solutions Ltd</h3>
+  <p>Built the React and TypeScript frontend of a Support Ticketing System in a small team.</p>
+  <h3>Industrial attachment, Neural Semiconductor Limited (23–27 November 2026)</h3>
+  <p>Five days covering analog design, RF and microwave, digital physical design, and RTL and verification.</p>
+
+  <h2>Skills</h2>
+  <p>React, TypeScript, Python, OpenCV, TensorFlow/Keras, MATLAB</p>
+</main>
+</body>
+</html>
