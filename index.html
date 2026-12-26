@@ -17,6 +17,10 @@
   a { color:var(--accent); }
   .soft { color:var(--soft); }
   .photo { width:170px; height:170px; border-radius:50%; object-fit:cover; border:3px solid var(--accent); }
+  nav { display:flex; gap:8px; margin-top:28px; border-bottom:1px solid var(--line); }
+  nav a { padding:8px 14px; text-decoration:none; border-bottom:3px solid transparent; }
+  nav a[aria-current] { border-color:var(--accent); font-weight:600; }
+  [hidden] { display:none; }
 </style>
 </head>
 <body>
@@ -30,6 +34,8 @@
     </div>
     <img class="photo" src="profile.jpg" alt="Yousha Muntahee">
   </header>
+  <nav><a href="#about">Portfolio</a><a href="#reports">Project reports</a></nav>
+  <section id="about">
 
   <h2>Education</h2>
   <h3>BSc in Electronics and Communication Engineering, KUET</h3>
@@ -59,6 +65,34 @@
 
   <h2>Skills</h2>
   <p>React, TypeScript, Python, OpenCV, TensorFlow/Keras, MATLAB, Ansys Lumerical, JavaScript, PHP, HTML, CSS</p>
+  </section>
+  <section id="reports">
+    <h2>Project reports</h2>
+    <ol>
+      <li><a href="Project%20Report/1.%20PDf-Project-report-on-ECE-2200%20%281%29.pdf" target="_blank">ECE 2200 project 1</a></li>
+      <li><a href="Project%20Report/2.%20Project%20report%202_%20ECE%202200.pdf" target="_blank">ECE 2200 project 2</a></li>
+      <li><a href="Project%20Report/3.%20DSA%20project.pdf" target="_blank">Data structures and algorithms</a></li>
+      <li><a href="Project%20Report/4.%20Microprocessor%20Project1.pdf" target="_blank">Microprocessor</a></li>
+      <li><a href="Project%20Report/5.%20CSE%20web%20development%20project%20report.pdf" target="_blank">Web development</a></li>
+      <li><a href="Project%20Report/6.%20Numerical_report1.pdf" target="_blank">Numerical methods</a></li>
+      <li><a href="Project%20Report/7.%20DCOM_Simulation_Rerport.pdf" target="_blank">Digital communication: simulation</a></li>
+      <li><a href="Project%20Report/8.%20DCOM_Hardware_Project_Report.pdf" target="_blank">Digital communication: hardware</a></li>
+      <li><a href="Project%20Report/9.%20DSP_Report%20%281%29.pdf" target="_blank">Digital signal processing</a></li>
+      <li><a href="Project%20Report/10.%20VLSI_Project_Report%20%281%29.pdf" target="_blank">VLSI</a></li>
+      <li><a href="Project%20Report/11.%20ML%20report.pdf" target="_blank">Machine learning</a></li>
+      <li><a href="Project%20Report/12.%20Wireless%20project.pdf" target="_blank">Wireless communication</a></li>
+      <li><a href="Project%20Report/13.%20DIP%20project.pdf" target="_blank">Digital image processing</a></li>
+    </ol>
+  </section>
 </main>
+<script>
+  function showTab() {
+    const tab = location.hash === '#reports' ? 'reports' : 'about';
+    document.querySelectorAll('section').forEach(el => el.hidden = el.id !== tab);
+    document.querySelectorAll('nav a').forEach(a => a.hash === '#' + tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  }
+  addEventListener('hashchange', showTab);
+  showTab();
+</script>
 </body>
 </html>
