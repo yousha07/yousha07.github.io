@@ -5,91 +5,68 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yousha Muntahee | ECE Portfolio</title>
 <style>
-  :root { color-scheme: light; --bg:#f5f8fa; --ink:#132238; --soft:#4d5d73; --line:#cfd9e3; --accent:#0b6e75; }
-  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 Georgia, "Times New Roman", serif; }
-  main { max-width:720px; margin:auto; padding:48px 20px; }
-  header { display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; }
-  h1 { font:600 2.4rem/1.15 Georgia, serif; margin:0; }
-  h2 { font:600 1.4rem Georgia, serif; border-bottom:2px solid var(--accent); padding-bottom:6px; margin-top:48px; }
-  h3 { font-size:1.05rem; margin:24px 0 4px; }
-  p { margin:6px 0; }
-  a { color:var(--accent); }
-  .soft { color:var(--soft); }
-  .photo { width:170px; height:170px; border-radius:50%; object-fit:cover; border:3px solid var(--accent); }
-  nav { display:flex; gap:8px; margin-top:28px; border-bottom:1px solid var(--line); }
-  nav a { padding:8px 14px; text-decoration:none; border-bottom:3px solid transparent; }
-  nav a[aria-current] { border-color:var(--accent); font-weight:600; }
-  [hidden] { display:none; }
-  main { max-width:860px; }
-  header { padding:28px; border-radius:20px; background:color-mix(in srgb, var(--accent) 12%, var(--bg)); }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
-  .card { border:1px solid var(--line); border-radius:14px; padding:16px; }
-  .card svg { width:100%; height:110px; background:color-mix(in srgb, var(--accent) 10%, var(--bg)); border-radius:10px; fill:none; stroke:var(--accent); stroke-width:3; }
-  .card h3 { margin-top:12px; }
-  .timeline { border-left:3px solid var(--accent); padding-left:20px; }
-  .timeline h3::before { content:""; float:left; width:13px; height:13px; border-radius:50%; background:var(--accent); margin:6px 0 0 -28px; }
-  .chips { display:flex; flex-wrap:wrap; gap:8px; }
-  .chips span { border:1px solid var(--accent); border-radius:99px; padding:4px 14px; }
-  #reports ol { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; padding:0; list-style-position:inside; }
-  #reports li { border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:14px; }
-  .card, .chips span, #reports li, nav a, .photo { transition:transform .2s, box-shadow .2s, background-color .2s; }
-  .card:hover, #reports li:hover { transform:translateY(-4px); box-shadow:0 8px 20px rgba(19,34,56,.15); }
-  .chips span:hover, nav a:hover { background:var(--accent); color:#fff; }
-  .photo:hover { transform:scale(1.05); }
-  a:hover { text-decoration-thickness:2px; }
-  @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
+:root{color-scheme:light;--bg:#f7f9fb;--ink:#14213a;--soft:#55647a;--line:#d5dde6;--accent:#1f4e79}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Calibri,Carlito,"Segoe UI",Arial,sans-serif}
+main{max-width:860px;margin:auto;padding:32px 16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:28px;border-radius:14px;background:#e6eef6}
+h1{font-size:2.3rem;line-height:1.2;margin:0}h2{font-size:1.4rem;border-bottom:2px solid var(--accent);padding-bottom:4px;margin-top:32px}h3{font-size:1.08rem;margin:18px 0 4px}p{margin:6px 0}a{color:var(--accent)}.soft{color:var(--soft)}
+.photo{width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:4px;margin-top:20px;border-bottom:1px solid var(--line)}
+nav a{padding:8px 13px;text-decoration:none;border-bottom:3px solid transparent}
+nav a[aria-current]{border-color:var(--accent);font-weight:700}
+[hidden]{display:none}
+.grid,#reports ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;padding:0}
+.card,#reports li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;list-style-position:inside;transition:transform .2s,box-shadow .2s}
+.card:hover,#reports li:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(20,33,58,.14)}
+.card img{width:100%;height:190px;object-fit:contain}
+.timeline{border-left:3px solid var(--accent);padding-left:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid var(--accent);border-radius:99px;padding:3px 13px}
+nav a:hover,.chips span:hover{background:var(--accent);color:#fff}
 </style>
 </head>
 <body>
 <main>
-  <header>
+<header>
     <div>
       <h1>Yousha Muntahee</h1>
-      <p>Final-semester ECE student at KUET </p>
-      <p class="soft">Interested in VLSI, Software, Electronics, Photonics, Networking, Communication Systems and other ECE fields</p>
+      <p>Final-year ECE student at KUET</p>
       <p><a href="mailto:ymyousha7@gmail.com">Email</a> &nbsp; <a href="https://github.com/yousha07">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/yousha-muntahee-a195102a8">LinkedIn</a> &nbsp; <a href="cv.pdf">Download CV</a></p>
     </div>
     <img class="photo" src="profile.jpg" alt="Yousha Muntahee">
   </header>
-  <nav><a href="#about">Portfolio</a><a href="#reports">Project reports</a></nav>
-  <section id="about">
-
-  <h2>Education</h2>
-  <h3>BSc in Electronics and Communication Engineering, KUET</h3>
-  <p>Final semester. CGPA 3.28/4.00.</p>
-
-  <h2>Research</h2>
-  <h3>Microring resonator based biosensor (undergraduate thesis, ongoing)</h3>
-  <p>Simulation-based study using Ansys Lumerical.</p>
-  <h3>Cryptographic approaches for IoT-cloud security (review paper, in progress)</h3>
-  <p>Reviews attribute-based encryption, lightweight cryptography and post-quantum methods.</p>
-
-  <h2>Academic projects</h2>
-  <div class="grid">
-    <div class="card"><svg viewBox="0 0 240 110" aria-hidden="true"><rect x="50" y="30" width="140" height="50" rx="6"/><rect x="62" y="42" width="15" height="26"/><rect x="87" y="42" width="15" height="26"/><rect x="112" y="42" width="15" height="26"/><rect x="137" y="42" width="15" height="26"/><rect x="162" y="42" width="15" height="26"/></svg><h3>License plate detection and character segmentation</h3>
-  <p>Classical image processing in Python and OpenCV: CLAHE, Sobel edges, Otsu thresholding, deskewing and projection-profile segmentation. Group project.</p></div>
-    <div class="card"><svg viewBox="0 0 240 110" aria-hidden="true"><circle cx="75" cy="10" r="4"/><circle cx="75" cy="40" r="4"/><circle cx="75" cy="70" r="4"/><circle cx="75" cy="100" r="4"/><circle cx="105" cy="10" r="4"/><circle cx="105" cy="40" r="4"/><circle cx="105" cy="70" r="4"/><circle cx="105" cy="100" r="4"/><circle cx="135" cy="10" r="4"/><circle cx="135" cy="40" r="4"/><circle cx="135" cy="70" r="4"/><circle cx="135" cy="100" r="4"/><circle cx="165" cy="10" r="4"/><circle cx="165" cy="40" r="4"/><circle cx="165" cy="70" r="4"/><circle cx="165" cy="100" r="4"/></svg><h3>16-QAM wireless system under noise</h3>
-  <p>MATLAB study of how noise affects a 16-QAM digital communication system. Group project.</p></div>
-    <div class="card"><svg viewBox="0 0 240 110" aria-hidden="true"><rect x="45" y="20" width="70" height="70"/><path d="M45 75l22-25 18 18 10-10 20 20"/><rect x="125" y="20" width="70" height="70" stroke-dasharray="7 5"/><path d="M148 45q12-14 24 0c0 10-12 8-12 18m0 10v2"/></svg><h3>Real vs AI-generated image classification</h3>
-  <p>CNN classifier built with TensorFlow and Keras on the CIFAKE dataset.</p></div>
-    <div class="card"><svg viewBox="0 0 240 110" aria-hidden="true"><path d="M85 40h70l6 55H79zM102 45V32a18 18 0 0 1 36 0v13"/></svg><h3>Clothing store management website</h3>
-  <p>Built with PHP, JavaScript, HTML and CSS.</p></div>
-  </div>
-
-  <h2>Experience</h2>
-  <div class="timeline">
-  <h3>Intern, Unicorn Software and Solutions Ltd (7–24 July 2026)</h3>
-  <p>Worked on the React and TypeScript frontend of a Support Ticketing System in a small team.</p>
-  <h3>Industrial attachment, Neural Semiconductor Limited (23–27 November 2026)</h3>
-  <p>Five days covering analog design, RF and microwave, digital physical design, and RTL and verification.</p>
-  </div>
-
-  <h2>Skills</h2>
-  <div class="chips"><span>React</span><span>TypeScript</span><span>Python</span><span>OpenCV</span><span>TensorFlow/Keras</span><span>MATLAB</span><span>Ansys Lumerical</span><span>JavaScript</span><span>PHP</span><span>HTML</span><span>CSS</span></div>
-  </section>
-  <section id="reports">
-    <h2>Project reports</h2>
-    <ol>
+<nav><a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#reports">Project reports</a></nav>
+<section id="about">
+<h2>Profile</h2><p>I am a final-year Electronics and Communication Engineering student at KUET with a broad interest in how hardware, software and signals work together. I am drawn to VLSI design and software development, and to communication systems and networking, which connect devices and people. I am also interested in photonics, the focus of my undergraduate thesis on a microring resonator based biosensor.</p>
+<h2>Education</h2><div class="timeline"><h3>BSc in Electronics and Communication Engineering</h3><p>Khulna University of Engineering and Technology (KUET). Expected August 2027. CGPA 3.28/4.00.</p>
+<h3>Higher Secondary Certificate, 2021</h3><p>Kushtia Government College. GPA 5.00/5.00.</p>
+<h3>Secondary School Certificate, 2019</h3><p>Kushtia Zilla School. GPA 5.00/5.00.</p></div>
+<h2>Leadership</h2><p><b>Assistant Class Representative (ACR)</b>, ECE, KUET (one semester)</p>
+</section>
+<section id="research">
+<h2>Research interests</h2><div class="chips"><span>Photonics</span><span>Cryptography</span><span>Image Processing</span></div><h2>Undergraduate thesis (ongoing)</h2><h3>Microring Resonator Based Biosensor</h3><p>Simulation-based photonic sensor study using Ansys Lumerical.</p>
+</section>
+<section id="experience">
+<h2>Experience</h2><div class="timeline"><h3>Intern, Unicorn Software and Solutions Ltd</h3><p class="soft">7–24 July 2026</p><p>Developed the React and TypeScript frontend of a Support Ticketing System in a small team, including public ticket submission and tracking and role-based Admin and Developer panels. Integrated it with the backend API and documented its architecture.</p>
+<h3>Industrial Attachment, Neural Semiconductor Limited</h3><p class="soft">23–27 November 2026</p><p>Five-day introduction to analog IC, RF and microwave, digital physical and RTL design, following the industry flow from schematic and layout to synthesis, place and route, and sign-off.</p></div>
+</section>
+<section id="projects">
+<h2>Featured projects</h2><div class="grid"><div class="card"><h3>ROM, PLA and PAL Circuit Design</h3><p>Designed two logic functions in three architectures at gate and CMOS transistor level; all 96 simulation checks passed in Icarus Verilog.</p><p><a href="Project%20Report/10.%20VLSI_Project_Report%20%281%29.pdf" target="_blank">Read report</a></p></div>
+<div class="card"><h3>Real vs AI-Generated Image Classification</h3><p>Compared three CNNs in TensorFlow/Keras on CIFAKE; the best, a residual CNN, reached 93.11% accuracy and 0.982 ROC-AUC on 20,000 test images.</p><p><a href="Project%20Report/11.%20ML%20report.pdf" target="_blank">Read report</a></p></div>
+<div class="card"><h3>License Plate Detection and Character Segmentation</h3><p>Two-person team. A classical Python/OpenCV pipeline that located the plate and separated all 10 characters on the test photograph.</p><p><a href="Project%20Report/13.%20DIP%20project.pdf" target="_blank">Read report</a></p></div>
+<div class="card"><h3>16-QAM Performance Under Noise</h3><p>Group project. Simulated a 100,000-bit link in MATLAB; bit error rate closely followed theory over 0 to 20 dB, and interference between symbols produced a clear error floor.</p><p><a href="Project%20Report/12.%20Wireless%20project.pdf" target="_blank">Read report</a></p></div>
+<div class="card"><h3>Clothing Store Management Website</h3><p>A PHP, SQL and JavaScript store with user login, product search, cart and checkout.</p><p><a href="Project%20Report/5.%20CSE%20web%20development%20project%20report.pdf" target="_blank">Read report</a></p></div>
+</div>
+</section>
+<section id="skills">
+<h2>Skills</h2><h3>Programming</h3><div class="chips"><span>Python</span><span>C</span><span>C++</span><span>TypeScript</span><span>JavaScript</span><span>PHP</span><span>SQL</span><span>PL/SQL</span><span>HTML</span><span>CSS</span></div><h3>Hardware and simulation</h3><div class="chips"><span>Verilog</span><span>MATLAB</span><span>Simulink</span><span>Ansys Lumerical</span><span>COMSOL</span><span>Microwind</span><span>Multisim</span></div><h3>Frameworks and tools</h3><div class="chips"><span>React</span><span>TensorFlow/Keras</span><span>OpenCV</span><span>Git</span><span>GitHub</span></div><h3>Professional</h3><div class="chips"><span>Teamwork</span><span>Communication</span><span>Presentation</span><span>Technical Report Writing</span></div><h3>Languages</h3><div class="chips"><span>Bangla (native)</span><span>English (professional proficiency)</span></div>
+</section>
+<section id="certificates">
+<h2>Certificates</h2><div class="grid">
+<div class="card"><a href="cert-neural.jpg" target="_blank"><img src="cert-neural.jpg" alt="Neural Semiconductor certificate"></a><h3>Industrial Attachment Program</h3><p>Certificate of participation, Neural Semiconductor, November 2026</p></div>
+<div class="card"><a href="cert-coursera.jpg" target="_blank"><img src="cert-coursera.jpg" alt="Coursera certificate"></a><h3>Supervised Machine Learning: Regression and Classification</h3><p>DeepLearning.AI and Stanford Online, Coursera, September 2025</p><p><a href="https://coursera.org/verify/K7YX26YR25IR" target="_blank">Verify</a></p></div></div>
+</section>
+<section id="reports">
+<h2>All project reports</h2><ol>
       <li><a href="Project%20Report/1.%20PDf-Project-report-on-ECE-2200%20%281%29.pdf" target="_blank">ECE 2200 project 1</a></li>
       <li><a href="Project%20Report/2.%20Project%20report%202_%20ECE%202200.pdf" target="_blank">ECE 2200 project 2</a></li>
       <li><a href="Project%20Report/3.%20DSA%20project.pdf" target="_blank">Data structures and algorithms</a></li>
@@ -104,16 +81,17 @@
       <li><a href="Project%20Report/12.%20Wireless%20project.pdf" target="_blank">Wireless communication</a></li>
       <li><a href="Project%20Report/13.%20DIP%20project.pdf" target="_blank">Digital image processing</a></li>
     </ol>
-  </section>
+</section>
 </main>
 <script>
-  function showTab() {
-    const tab = location.hash === '#reports' ? 'reports' : 'about';
-    document.querySelectorAll('section').forEach(el => el.hidden = el.id !== tab);
-    document.querySelectorAll('nav a').forEach(a => a.hash === '#' + tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  }
-  addEventListener('hashchange', showTab);
-  showTab();
+function showTab(){
+  let tab=location.hash.slice(1);
+  if(!document.querySelector('section[id="'+tab+'"]')) tab='about';
+  document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==tab);
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+}
+addEventListener('hashchange',showTab);
+showTab();
 </script>
 </body>
 </html>
