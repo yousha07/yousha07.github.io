@@ -16,9 +16,7 @@
   p { margin:6px 0; }
   a { color:var(--accent); }
   .soft { color:var(--soft); }
-  /* 16-point grid, like a 16-QAM constellation */
-  .dots { display:grid; grid-template-columns:repeat(4,10px); gap:14px; }
-  .dots i { width:10px; height:10px; border-radius:50%; background:var(--accent); }
+  .photo { width:170px; height:170px; border-radius:50%; object-fit:cover; border:3px solid var(--accent); }
 </style>
 </head>
 <body>
@@ -26,12 +24,16 @@
   <header>
     <div>
       <h1>Yousha Muntahee</h1>
-      <p>Final-semester ECE student at KUET and frontend developer</p>
-      <p class="soft">Interested in networking and other ECE fields</p>
-      <p><a href="mailto:ymyousha7@gmail.com">Email</a> &nbsp; <a href="https://github.com/yousha07">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/yousha-muntahee-a195102a8?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a> &nbsp; <a href="cv.pdf">Download CV</a></p>
+      <p>Final-semester ECE student at KUET </p>
+      <p class="soft">Interested in VLSI, Software, Electronics, Photonics, Networking, Communication Systems and other ECE fields</p>
+      <p><a href="mailto:ymyousha7@gmail.com">Email</a> &nbsp; <a href="https://github.com/yousha07">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/yousha-muntahee-a195102a8">LinkedIn</a> &nbsp; <a href="cv.pdf">Download CV</a></p>
     </div>
-    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <img class="photo" src="profile.jpg" alt="Yousha Muntahee">
   </header>
+
+  <h2>Education</h2>
+  <h3>BSc in Electronics and Communication Engineering, KUET</h3>
+  <p>Final semester. CGPA 3.28/4.00.</p>
 
   <h2>Research</h2>
   <h3>Microring resonator based biosensor (undergraduate thesis, ongoing)</h3>
@@ -46,15 +48,17 @@
   <p>MATLAB study of how noise affects a 16-QAM digital communication system. Group project.</p>
   <h3>Real vs AI-generated image classification</h3>
   <p>CNN classifier built with TensorFlow and Keras on the CIFAKE dataset.</p>
+  <h3>Clothing store management website</h3>
+  <p>Built with PHP, JavaScript, HTML and CSS.</p>
 
   <h2>Experience</h2>
-  <h3>Frontend developer, Unicorn Software and Solutions Ltd</h3>
-  <p>Built the React and TypeScript frontend of a Support Ticketing System in a small team.</p>
+  <h3>Intern, Unicorn Software and Solutions Ltd (7–24 July 2026)</h3>
+  <p>Worked on the React and TypeScript frontend of a Support Ticketing System in a small team.</p>
   <h3>Industrial attachment, Neural Semiconductor Limited (23–27 November 2026)</h3>
   <p>Five days covering analog design, RF and microwave, digital physical design, and RTL and verification.</p>
 
   <h2>Skills</h2>
-  <p>React, TypeScript, Python, OpenCV, TensorFlow/Keras, MATLAB</p>
+  <p>React, TypeScript, Python, OpenCV, TensorFlow/Keras, MATLAB, Ansys Lumerical, JavaScript, PHP, HTML, CSS</p>
 </main>
 </body>
 </html>
